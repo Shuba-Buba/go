@@ -224,4 +224,10 @@ sem-11/
   readings/
   catalog/
   treewalk/
+sem-12/
+  inspect/
+  fieldtags/
+  structpatch/
+  querydecode/
+  graphcopy/
 ```
