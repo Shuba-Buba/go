@@ -230,4 +230,12 @@ sem-12/
   structpatch/
   querydecode/
   graphcopy/
+sem-13/
+  memlayout/
+  fieldread/
+  poolparty/
 ```
+
+В семинаре 13 простая задача — [memlayout](sem-13/memlayout/README.md).
+[fieldread](sem-13/fieldread/README.md) и [poolparty](sem-13/poolparty/README.md)
+имеют среднюю сложность. Описание и порядок работы — в [sem-13](sem-13/README.md).
